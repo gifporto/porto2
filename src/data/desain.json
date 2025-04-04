@@ -1,27 +1,30 @@
 [
     {
-      "imagedesain": "./img/sg1.png"
+      "imagedesain": "./img/desain/sg1.png"
     },
     {
-      "imagedesain": "./img/sg2.png"
+      "imagedesain": "./img/desain/sg2.png"
     },
     {
-      "imagedesain": "./img/sg3.png"
+      "imagedesain": "./img/desain/sg3.png"
     },
     {
-      "imagedesain": "./img/sg4.png"
+      "imagedesain": "./img/desain/sg4.png"
     },
     {
-      "imagedesain": "./img/sg5.png"
+      "imagedesain": "./img/desain/sg5.png"
     },
     {
-      "imagedesain": "./img/sg6.png"
+      "imagedesain": "./img/desain/sg6.png"
     },
     {
-      "imagedesain": "./img/sg7.png"
+      "imagedesain": "./img/desain/sg7.png"
     },
     {
-      "imagedesain": "./img/sg8.png"
+      "imagedesain": "./img/desain/sg8.png"
+    },
+    {
+      "imagedesain": "./img/desain/sg9.png"
     }
 
   ]

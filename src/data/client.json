@@ -1,37 +1,37 @@
 [
   {
     "linkclient": "https://msvstudio.co.id/",
-    "imageclient": "./img/client-msvlogo.png"
+    "imageclient": "./img/client/client-msvlogo.png"
 
   },
 
   {
     "linkclient": "https://tries.co.id/",
-    "imageclient": "./img/client-trieslogo.png"
+    "imageclient": "./img/client/client-trieslogo.png"
 
   },
 
   {
     "linkclient": "https://cakraagroin.com/",
-    "imageclient": "./img/client-cakralogo.png"
+    "imageclient": "./img/client/client-cakralogo.png"
 
   },
 
   {
     "linkclient": "https://www.instagram.com/cutting_sticker_yogyakarta/",
-    "imageclient": "./img/client-dyktalogo.png"
+    "imageclient": "./img/client/client-dyktalogo.png"
 
   },
 
   {
     "linkclient": "https://www.pondokhatithuluse.com",
-    "imageclient": "./img/client-thuluselogo.png"
+    "imageclient": "./img/client/client-thuluselogo.png"
 
   },
 
   {
     "linkclient": "https://bsi.uad.ac.id",
-    "imageclient": "./img/client-bsilogo.png"
+    "imageclient": "./img/client/client-bsilogo.png"
 
   }
 ]

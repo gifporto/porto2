@@ -6,6 +6,7 @@ import datablender from '../data/blender.json';
 import dataclient from '../data/client.json';
 import datasertif from '../data/sertif.json'
 import { TypeAnimation } from 'react-type-animation';
+import { motion, AnimatePresence } from 'framer-motion';
 
 const All = () => {
 
@@ -465,9 +466,9 @@ const All = () => {
                                         <li className={activeTab === "desain" ? "btn active" : "btn"} onClick={() => handleTabClick("desain")}>
                                             Graphic Design
                                         </li>
-                                        <li className={activeTab === "blender" ? "btn active" : "btn"} onClick={() => handleTabClick("blender")}>
+                                        {/* <li className={activeTab === "blender" ? "btn active" : "btn"} onClick={() => handleTabClick("blender")}>
                                             3D Model
-                                        </li>
+                                        </li> */}
                                     </ul>
                                 </div>
                                 <ul className="pt-3">
@@ -535,7 +536,7 @@ const All = () => {
                                     </div>
 
                                     {/* <!-- blender  --> */}
-                                    <div className='blender all'>
+                                    {/* <div className='blender all'>
                                         <div className='grid gap-4 lg:grid-cols-3 sm:grid-cols-2 grid-cols-1'>
                                             {datablender.map((card, i) => (
                                                 <div key={i}>
@@ -547,7 +548,7 @@ const All = () => {
                                                 </div>
                                             ))}
                                         </div>
-                                    </div>
+                                    </div> */}
                                 </ul>
                                 <div class="tabs_wrap mt-3 lg:hidden">
                                     <ul class="flex flex-wrap lg:justify-start justify-center gap-2">
@@ -563,9 +564,9 @@ const All = () => {
                                         <li className={activeTab === "desain" ? "btn active" : "btn"} onClick={() => handleTabClick("desain")}>
                                             Graphic Design
                                         </li>
-                                        <li className={activeTab === "blender" ? "btn active" : "btn"} onClick={() => handleTabClick("blender")}>
+                                        {/* <li className={activeTab === "blender" ? "btn active" : "btn"} onClick={() => handleTabClick("blender")}>
                                             3D Model
-                                        </li>
+                                        </li> */}
                                     </ul>
                                 </div>
                             </div>

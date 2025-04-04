@@ -2,24 +2,29 @@
     {
       "juduluiux": "Shift Mobile Attendance.",
       "deskripsiuiux": "As attendance for employees and project management at PT. Tries Digital Indonesia.",
-      "imageuiux": "./img/ui-tries.png"
+      "imageuiux": "./img/uiux/ui-tries.png"
     },
   
     {
       "juduluiux": "Product Catalog.",
       "deskripsiuiux": "As a product catalog that offers products and staff management at PT. Cakra Agro.",
-      "imageuiux": "./img/ui-cakra.png"
+      "imageuiux": "./img/uiux/ui-cakra.png"
     },
   
     {
       "juduluiux": "Waste Bank.",
       "deskripsiuiux": "As a Mobile Project, to locate the nearest waste bank and sell household waste.",
-      "imageuiux": "./img/ui-sampah.png"
+      "imageuiux": "./img/uiux/ui-sampah.png"
     },
     {
       "juduluiux": "E-Skrips.",
       "deskripsiuiux": "As Thesis Research, with features for submission and monitoring of UAD students' theses.",
-      "imageuiux": "./img/ui-eskrips.png"
+      "imageuiux": "./img/uiux/ui-eskrips.png"
+    },
+    {
+      "juduluiux": "Andara Imperial Terrace.",
+      "deskripsiuiux": "Provides information and sales services for villas and tourism areas.",
+      "imageuiux": "./img/uiux/ui-ait.png"
     }
 ]
   
