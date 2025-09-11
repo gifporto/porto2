@@ -9,7 +9,6 @@
     "@testing-library/jest-dom": "^5.17.0",
     "@testing-library/react": "^13.4.0",
     "@testing-library/user-event": "^13.5.0",
-    "@vitejs/plugin-react": "^4.3.2",
     "framer-motion": "^11.9.0",
     "maath": "^0.10.8",
     "react-color": "^2.19.3",
@@ -26,11 +25,11 @@
   },
   "scripts": {
     "start": "react-scripts start",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d build",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "eslintConfig": {
     "extends": [
@@ -51,7 +50,6 @@
     ]
   },
   "devDependencies": {
-    "gh-pages": "^6.1.1",
-    "vite": "^5.4.8"
+    "gh-pages": "^6.3.0"
   }
 }
