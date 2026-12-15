@@ -7,8 +7,44 @@ import dataclient from '../data/client.json';
 import datasertif from '../data/sertif.json'
 import { TypeAnimation } from 'react-type-animation';
 import { motion, AnimatePresence } from 'framer-motion';
+const BASE_URL = process.env.PUBLIC_URL || '';
+
+const resolveAssetPath = (path) => {
+    if (!path || typeof path !== 'string') return path;
+    if (path.startsWith('http://') || path.startsWith('https://') || path.startsWith('data:')) {
+        return path;
+    }
+
+    const cleanPath = path.replace(/^\.?\//, '').replace(/^public\//, '');
+    return `${BASE_URL}/${cleanPath}`;
+};
+
+const mapListImages = (list, key) =>
+    (Array.isArray(list) ? list : []).map((item) => ({
+        ...item,
+        [key]: resolveAssetPath(item[key]),
+    }));
+
+const ASSETS = {
+    myfoto: resolveAssetPath('img/myfoto1.png'),
+    figma: resolveAssetPath('img/figma.svg'),
+    corel: resolveAssetPath('img/corel.svg'),
+    blender: resolveAssetPath('img/blender.svg'),
+    premiere: resolveAssetPath('img/premiere.svg'),
+    react: resolveAssetPath('img/react.svg'),
+    laravel: resolveAssetPath('img/laravel.svg'),
+    codeigniter: resolveAssetPath('img/codeigniter.svg'),
+    tailwind: resolveAssetPath('img/tailwind.svg'),
+    bootstrap: resolveAssetPath('img/bootstrap.svg'),
+};
 
 const All = () => {
+    const clientList = mapListImages(dataclient, 'imageclient');
+    const webList = mapListImages(dataweb, 'imageweb');
+    const uiuxList = mapListImages(datauiux, 'imageuiux');
+    const desainList = mapListImages(datadesain, 'imagedesain');
+    const blenderList = mapListImages(datablender, 'imageblender');
+    const sertifList = mapListImages(datasertif, 'imagesertif');
 
     // darkmode
     // Dark mode disave dilocal
@@ -86,7 +122,7 @@ const All = () => {
                         <div className='wrapperprofile'>
                             <div className='text-center'>
                                 <div className="relative"> 
-                                    <img src="./img/myfoto1.png" alt="Taufiq Aditya" className="relative z-20 max-w-full mx-auto w-40" />
+                                    <img src={ASSETS.myfoto} alt="Taufiq Aditya" className="relative z-20 max-w-full mx-auto w-40" />
                                     <div className="absolute rounded-full w-96 h-96 lg:w-80 lg:h-80 bg-primary dark:bg-primary2 bottom-12 left-3/4 dark:left-1/4 -translate-x-1/2 transition-all transform duration-300 ease-out"></div>
                                     {/* <div className="absolute w-96 h-96 lg:w-80 lg:h-80 bottom-12 left-1/2 -translate-x-1/2">
                                         
@@ -298,7 +334,7 @@ const All = () => {
                                 <h4 class="text1 mt-10">Clients</h4>
                                 <div class="w-full bg-slate-800 rounded-xl">
                                     <div class="flex flex-wrap items-center justify-center">
-                                        {dataclient.map((card, i) => (
+                                        {clientList.map((card, i) => (
                                             <div key={i}>
                                                 <a href={card.linkclient}>
                                                     <img class="max-w-[100px] lg:max-w-[120px] mx-4 py-4 transition duration-500 hover:scale-110" src={card.imageclient} alt=""/>
@@ -365,7 +401,7 @@ const All = () => {
                                             <div class="mx-2 my-1 flex flex-wrap">
                                                 <div class="wrappernewtool">
                                                     <div class="containernewtool">
-                                                        <img class="h-auto" src="./img/figma.svg" alt="Logo" />
+                                                        <img class="h-auto" src={ASSETS.figma} alt="Logo" />
                                                     </div>
                                                     <div class="tooltiptext">
                                                         <h3 class="tools-h3">Figma</h3>
@@ -374,7 +410,7 @@ const All = () => {
                                                 </div>
                                                 <div class="wrappernewtool">
                                                     <div class="containernewtool">
-                                                        <img class="w-24 h-auto" src="./img/corel.svg" alt="Logo" />
+                                                        <img class="w-24 h-auto" src={ASSETS.corel} alt="Logo" />
                                                     </div>
                                                     <div class="tooltiptext">
                                                         <h3 class="tools-h3">CorelDraw</h3>
@@ -383,7 +419,7 @@ const All = () => {
                                                 </div>
                                                 <div class="wrappernewtool">
                                                     <div class="containernewtool">
-                                                        <img class="h-auto" src="./img/blender.svg" alt="Logo" />
+                                                        <img class="h-auto" src={ASSETS.blender} alt="Logo" />
                                                     </div>
                                                     <div class="tooltiptext">
                                                         <h3 class="tools-h3">Blender</h3>
@@ -392,7 +428,7 @@ const All = () => {
                                                 </div>
                                                 <div class="wrappernewtool">
                                                     <div class="containernewtool">
-                                                        <img class="h-auto" src="./img/premiere.svg" alt="Logo" />
+                                                        <img class="h-auto" src={ASSETS.premiere} alt="Logo" />
                                                     </div>
                                                     <div class="tooltiptext">
                                                         <h3 class="tools-h3">Premiere</h3>
@@ -401,7 +437,7 @@ const All = () => {
                                                 </div>
                                                 <div class="wrappernewtool">
                                                     <div class="containernewtool">
-                                                        <img class="h-auto" src="./img/react.svg" alt="Logo" />
+                                                        <img class="h-auto" src={ASSETS.react} alt="Logo" />
                                                     </div>
                                                     <div class="tooltiptext">
                                                         <h3 class="tools-h3">React</h3>
@@ -410,7 +446,7 @@ const All = () => {
                                                 </div>
                                                 <div class="wrappernewtool">
                                                     <div class="containernewtool">
-                                                        <img class="h-auto" src="./img/laravel.svg" alt="Logo" />
+                                                        <img class="h-auto" src={ASSETS.laravel} alt="Logo" />
                                                     </div>
                                                     <div class="tooltiptext">
                                                         <h3 class="tools-h3">Laravel</h3>
@@ -419,7 +455,7 @@ const All = () => {
                                                 </div>
                                                 <div class="wrappernewtool">
                                                     <div class="containernewtool">
-                                                        <img class="h-auto" src="./img/codeigniter.svg" alt="Logo" />
+                                                        <img class="h-auto" src={ASSETS.codeigniter} alt="Logo" />
                                                     </div>
                                                     <div class="tooltiptext">
                                                         <h3 class="tools-h3">CodeIgniter</h3>
@@ -428,7 +464,7 @@ const All = () => {
                                                 </div>
                                                 <div class="wrappernewtool">
                                                     <div class="containernewtool">
-                                                        <img class="h-auto" src="./img/tailwind.svg" alt="Logo" />
+                                                        <img class="h-auto" src={ASSETS.tailwind} alt="Logo" />
                                                     </div>
                                                     <div class="tooltiptext">
                                                         <h3 class="tools-h3">Tailwind</h3>
@@ -437,7 +473,7 @@ const All = () => {
                                                 </div>
                                                 <div class="wrappernewtool">
                                                     <div class="containernewtool">
-                                                        <img class="h-auto" src="./img/bootstrap.svg" alt="Logo" />
+                                                        <img class="h-auto" src={ASSETS.bootstrap} alt="Logo" />
                                                     </div>
                                                     <div class="tooltiptext">
                                                         <h3 class="tools-h3">Bootstrap</h3>
@@ -475,7 +511,7 @@ const All = () => {
                                     {/* <!-- frontend  --> */}
                                     <div className='frontend all'>
                                         <div className='grid gap-4 lg:grid-cols-3'>
-                                            {dataweb.map((card, i) => (
+                                            {webList.map((card, i) => (
                                             <div key={i} className="bg-slate-100 rounded-xl dark:bg-slate-800 p-4 dark:hover:shadow-primary2 ease-linear group"> 
                                                 <li class="w-full">
                                                     <img className="w-full drop-shadow-sm shadow-md group-hover:scale-105 ease-linear duration-200 rounded-md" src={card.imageweb} alt="home" />
@@ -508,7 +544,7 @@ const All = () => {
                                     {/* <!-- uiux  --> */}
                                     <div className='uiux all'>
                                         <div className='grid gap-4 lg:grid-cols-4 sm:grid-cols-2 grid-cols-1'>
-                                            {datauiux.map((card, i) => (
+                                            {uiuxList.map((card, i) => (
                                             <div key={i}>
                                                 <li class="w-full">
                                                     <img src={card.imageuiux} alt="" class="px-4 md:px-0 w-full drop-shadow-lg dark:hover:drop-shadow-[0_8px_5px_#F4D160] hover:scale-110 dark:decoration-purple-200 ease-linear transition-all duration-500 rounded-md"/>
@@ -525,7 +561,7 @@ const All = () => {
                                     {/* <!-- desain  --> */}
                                     <div className='desain all'>
                                         <div className='grid gap-4 lg:grid-cols-5 sm:grid-cols-4 grid-cols-2'>
-                                            {datadesain.map((card, i) => (
+                                            {desainList.map((card, i) => (
                                                 <div key={i}>
                                                     <li class="w-full">
                                                         <img src={card.imagedesain} alt="" class="w-full shadow-md hover:scale-110 ease-linear duration-500 rounded-md dark:hover:shadow-primary2 dark:hover:shadow-lg"/>
@@ -538,7 +574,7 @@ const All = () => {
                                     {/* <!-- blender  --> */}
                                     {/* <div className='blender all'>
                                         <div className='grid gap-4 lg:grid-cols-3 sm:grid-cols-2 grid-cols-1'>
-                                            {datablender.map((card, i) => (
+                                            {blenderList.map((card, i) => (
                                                 <div key={i}>
                                                     <li class="w-full">
                                                         <div class="rounded-lg shadow-md  overflow-hidden relative hover:scale-95 transition-all duration-500 dark:hover:shadow-primary2 dark:hover:shadow-lg ease-linear group">
@@ -574,7 +610,7 @@ const All = () => {
                             {/* opsi 4 */}
                             <div className='w-full flex flex-wrap test4 testall'>
                                 <div className='grid gap-4 lg:grid-cols-3 sm:grid-cols-2 grid-cols-1'>
-                                    {datasertif.map((card, i) => (
+                                    {sertifList.map((card, i) => (
                                         <div key={i}>
                                             <div class="bg-slate-100 rounded-xl dark:hover:shadow-primary2 ease-linear shadow-lg overflow-hidden m-1 dark:bg-slate-800 group">
                                                 <img class="w-full shadow-md group-hover:scale-110 transition-all duration-500 ease-out" src={card.imagesertif} alt=""/>
