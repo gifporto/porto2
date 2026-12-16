@@ -6,12 +6,8 @@ const HeroSection3D = ({ onExploreClick, onArchiveClick, heroSlotRef }) => {
     <section className="relative z-10 flex min-h-screen w-full items-center overflow-hidden px-6 py-12 transition-all duration-500 ease-in lg:px-14">
       {/* Aksen dekoratif latar belakang */}
       <div className="relative z-10 mx-auto grid w-full max-w-6xl items-center gap-8 lg:grid-cols-12">
-        {/* Kolom Kiri: Konten Teks & CTA */}
-        <div className="space-y-5 lg:col-span-7">
-          <span className="inline-block rounded-full bg-primary/15 px-3.5 py-1 text-xs font-semibold text-primary dark:bg-primary2/15 dark:text-primary2">
-            Interactive 3D Portfolio
-          </span>
-
+        {/* Kolom Kiri (Desktop) / Bawah (Mobile): Konten Teks & CTA */}
+        <div className="order-2 space-y-5 lg:order-1 lg:col-span-7">
           <h1 className="text-3xl font-bold leading-tight text-dark dark:text-white sm:text-4xl lg:text-5xl">
             Taufiq Aditya Putra
           </h1>
@@ -66,11 +62,11 @@ const HeroSection3D = ({ onExploreClick, onArchiveClick, heroSlotRef }) => {
           </div>
         </div>
 
-        {/* Kolom Kanan: Anchor Slot Posisi Awal 3D */}
-        <div className="lg:col-span-5">
+        {/* Kolom Kanan (Desktop) / Atas (Mobile): Anchor Slot Posisi Awal 3D */}
+        <div className="order-1 lg:order-2 lg:col-span-5">
           <div
             ref={heroSlotRef}
-            className="relative h-[340px] w-full overflow-hidden rounded-2xl sm:h-[400px] lg:h-[450px]"
+            className="relative h-[280px] w-full overflow-hidden rounded-2xl sm:h-[360px] lg:h-[450px]"
           >
           </div>
         </div>
