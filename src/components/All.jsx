@@ -95,7 +95,7 @@ const All = ({ sidebarSlotRef }) => {
             <div className="flex-1 min-w-0">
                 <div className="flex flex-wrap">
                     {/* bottom bar mobile */}
-                    <div className="tabs_wrap2 fixed bottom-0 left-0 right-0 m-1 py-1 bg-white  bg-opacity-10 backdrop-filter backdrop-blur-lg rounded-lg shadow lg:hidden z-30">
+                    <div className="tabs_wrap2 fixed bottom-0 left-0 right-0 m-1 py-1 bg-white bg-opacity-10 backdrop-filter backdrop-blur-lg rounded-lg shadow lg:hidden z-30">
                         <ul className="flex justify-end gap-2 py-2 px-4">
                             <li className={activeTab2 === "test1" ? "btn3 active" : "btn3"} onClick={() => handle2TabClick("test1")}>
                                 About
@@ -359,6 +359,9 @@ const All = ({ sidebarSlotRef }) => {
                                         <li className={activeTab === "desain" ? "btn active" : "btn"} onClick={() => handleTabClick("desain")}>
                                             Graphic Design
                                         </li>
+                                        <li className={activeTab === "blender" ? "btn active" : "btn"} onClick={() => handleTabClick("blender")}>
+                                            3D Model
+                                        </li>
                                     </ul>
                                 </div>
                                 <ul className="pt-3">
@@ -424,6 +427,25 @@ const All = ({ sidebarSlotRef }) => {
                                             ))}
                                         </div>
                                     </div>
+
+                                    {/* blender */}
+                                    <div className='blender all'>
+                                        <div className='grid gap-4 lg:grid-cols-3 sm:grid-cols-2 grid-cols-1'>
+                                            {blenderList.map((card, i) => (
+                                                <div key={i}>
+                                                    <li className="w-full">
+                                                        <div className="rounded-lg shadow-md overflow-hidden relative hover:scale-95 transition-all duration-500 dark:hover:shadow-primary2 dark:hover:shadow-lg ease-linear group">
+                                                            <img
+                                                                src={card.imageblender}
+                                                                alt=""
+                                                                className="h-full w-full group-hover:scale-150 group-hover:rotate-12 transition-all duration-300 ease-linear"
+                                                            />
+                                                        </div>
+                                                    </li>
+                                                </div>
+                                            ))}
+                                        </div>
+                                    </div>
                                 </ul>
                                 <div className="tabs_wrap mt-3 lg:hidden">
                                     <ul className="flex flex-wrap lg:justify-start justify-center gap-2">
@@ -435,6 +457,9 @@ const All = ({ sidebarSlotRef }) => {
                                         </li>
                                         <li className={activeTab === "desain" ? "btn active" : "btn"} onClick={() => handleTabClick("desain")}>
                                             Graphic Design
+                                        </li>
+                                        <li className={activeTab === "blender" ? "btn active" : "btn"} onClick={() => handleTabClick("blender")}>
+                                            3D Model
                                         </li>
                                     </ul>
                                 </div>

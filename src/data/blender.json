@@ -1,21 +1,21 @@
 [
     {
-      "imageblender": "./img/g1.webp"
+      "imageblender": "./img/3d/g1.webp"
     },
     {
-      "imageblender": "./img/g2.webp"
+      "imageblender": "./img/3d/g2.webp"
     },
     {
-      "imageblender": "./img/g3.webp"
+      "imageblender": "./img/3d/g3.webp"
     },
     {
-      "imageblender": "./img/g4.webp"
+      "imageblender": "./img/3d/g4.webp"
     },
     {
-      "imageblender": "./img/g5.webp"
+      "imageblender": "./img/3d/g5.webp"
     },
     {
-      "imageblender": "./img/g6.webp"
+      "imageblender": "./img/3d/g6.webp"
     }
 
   ]
